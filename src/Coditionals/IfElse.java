@@ -8,10 +8,12 @@ public class IfElse {
 		
 		if (num%10 == 0)
 		{
+//			int i = 0;
 			System.out.println("Num is even");
 		}
 		
 		System.out.println("Bye");
+//		System.out.println(i);
 	}
 
 }
